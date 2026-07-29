@@ -691,7 +691,7 @@ A funnel simply counts how many users pass each sequential milestone:
 
 $$\text{Signed Up} \rightarrow \text{Made a Deposit} \rightarrow \text{Placed a Trade} \rightarrow \text{Active in Last 30 Days}$$
 
-No model needed — but for a just-launched platform, this is arguably the single most important
+No model needed —  this is arguably the single most important
 chart in the whole app: it shows exactly where users drop off, which matters more right now than
 fine-grained clustering.
         """,
