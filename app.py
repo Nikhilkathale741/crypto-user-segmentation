@@ -768,7 +768,7 @@ With most users at zero activity, a single K-Means pass on everyone mostly just 
 "active vs. dormant." Re-running K-Means on **only** the users who have traded at least once
 removes that dominant split and can reveal finer-grained trading personas (e.g. frequent small
 trades vs. infrequent large trades) among your real user base. Same log1p + StandardScaler +
-elbow/silhouette logic as before, just on a filtered subset.
+elbow/silhouette logic as before, just on a filtered .
         """,
     )
     active_traders = fe[fe["has_traded"] == 1].copy()
